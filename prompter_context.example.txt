@@ -1,0 +1,7 @@
+Copy this file to prompter_context.txt and edit it. That file stays on your PC
+and is never uploaded (it's in .gitignore).
+
+Example:
+Windows 11 PC with an RTX 3070. I'm not a programmer. I build Python trading
+bots (paper trading only) and Unreal Engine 5 projects. I value my time at
+about $25/hr, so prefer the simplest approach that works.
